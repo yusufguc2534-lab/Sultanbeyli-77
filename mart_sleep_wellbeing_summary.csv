@@ -1,0 +1,74 @@
+age_group,primary_platform,usage_category,total_students,avg_gpa,avg_sleep_hours,avg_stress_score,avg_mental_health_score
+18-21,tiktok,Orta Kullanıcı (3-6s),420,,6.96,12.13,83.46
+18-21,youtube,Orta Kullanıcı (3-6s),273,,6.96,11.73,83.27
+18-21,x (twitter),Düşük Kullanıcı (<3s),30,,7.65,6.47,90.4
+22-25,instagram,Yüksek Kullanıcı (>6s),34,,5.57,21.03,65.65
+26 ve ustu,reddit,Yüksek Kullanıcı (>6s),2,,5.2,19.5,66.5
+18 alti,youtube,Düşük Kullanıcı (<3s),37,,7.7,6.78,92.22
+22-25,reddit,Orta Kullanıcı (3-6s),7,,7.23,11.14,81.71
+26 ve ustu,linkedin,Orta Kullanıcı (3-6s),1,,7.0,14.0,73.0
+18-21,linkedin,Yüksek Kullanıcı (>6s),19,,5.72,19.16,67.53
+18 alti,instagram,Düşük Kullanıcı (<3s),59,,7.54,7.64,90.73
+26 ve ustu,tiktok,Orta Kullanıcı (3-6s),5,,6.92,11.2,81.4
+22-25,snapchat,Yüksek Kullanıcı (>6s),6,,5.38,19.83,65.0
+26 ve ustu,instagram,Yüksek Kullanıcı (>6s),2,,5.55,12.5,70.5
+22-25,x (twitter),Orta Kullanıcı (3-6s),7,,7.26,11.43,85.0
+22-25,tiktok,Düşük Kullanıcı (<3s),21,,7.7,6.24,94.14
+18 alti,reddit,Düşük Kullanıcı (<3s),15,,7.39,6.4,90.87
+18 alti,instagram,Orta Kullanıcı (3-6s),209,,6.86,11.81,82.92
+26 ve ustu,tiktok,Düşük Kullanıcı (<3s),2,,7.65,4.0,94.5
+18-21,instagram,Orta Kullanıcı (3-6s),513,,7.05,11.29,84.06
+18-21,snapchat,Düşük Kullanıcı (<3s),40,,7.7,8.35,90.35
+18-21,reddit,Düşük Kullanıcı (<3s),31,,7.74,8.26,91.32
+18 alti,linkedin,Düşük Kullanıcı (<3s),2,,8.5,0.5,96.0
+26 ve ustu,youtube,Orta Kullanıcı (3-6s),2,,6.95,14.0,84.0
+18 alti,youtube,Orta Kullanıcı (3-6s),132,,6.9,12.1,84.04
+18-21,tiktok,Düşük Kullanıcı (<3s),137,,7.65,6.77,92.09
+18-21,youtube,Düşük Kullanıcı (<3s),97,,7.69,8.0,91.69
+18-21,x (twitter),Orta Kullanıcı (3-6s),62,,6.99,10.45,84.37
+22-25,reddit,Düşük Kullanıcı (<3s),3,,8.2,4.33,96.0
+18 alti,tiktok,Yüksek Kullanıcı (>6s),102,,5.85,19.59,66.18
+18 alti,linkedin,Orta Kullanıcı (3-6s),10,,7.0,14.7,82.9
+18-21,reddit,Orta Kullanıcı (3-6s),60,,6.97,11.65,83.97
+18-21,instagram,Düşük Kullanıcı (<3s),153,,7.65,7.54,91.97
+22-25,youtube,Yüksek Kullanıcı (>6s),16,,5.79,19.06,66.88
+18-21,snapchat,Orta Kullanıcı (3-6s),177,,7.02,11.5,82.94
+18 alti,snapchat,Yüksek Kullanıcı (>6s),43,,5.5,20.79,65.3
+26 ve ustu,youtube,Düşük Kullanıcı (<3s),1,,9.1,5.0,91.0
+22-25,linkedin,Orta Kullanıcı (3-6s),7,,7.19,12.57,80.43
+18 alti,reddit,Yüksek Kullanıcı (>6s),22,,5.61,17.95,68.23
+22-25,tiktok,Yüksek Kullanıcı (>6s),28,,5.38,21.93,63.29
+18 alti,x (twitter),Orta Kullanıcı (3-6s),24,,7.09,11.5,85.83
+18-21,snapchat,Yüksek Kullanıcı (>6s),95,,5.53,20.23,65.35
+18 alti,tiktok,Orta Kullanıcı (3-6s),174,,7.0,11.49,84.67
+22-25,youtube,Orta Kullanıcı (3-6s),29,,6.83,10.69,82.55
+18 alti,linkedin,Yüksek Kullanıcı (>6s),8,,5.93,17.0,66.25
+18-21,reddit,Yüksek Kullanıcı (>6s),52,,5.56,20.42,65.1
+18 alti,snapchat,Orta Kullanıcı (3-6s),69,,7.14,11.39,85.12
+18 alti,x (twitter),Düşük Kullanıcı (<3s),9,,7.96,6.11,95.11
+22-25,x (twitter),Yüksek Kullanıcı (>6s),7,,6.69,15.57,78.43
+18 alti,instagram,Yüksek Kullanıcı (>6s),118,,5.66,20.23,66.51
+18-21,linkedin,Düşük Kullanıcı (<3s),13,,7.68,7.54,91.23
+22-25,snapchat,Düşük Kullanıcı (<3s),4,,7.33,6.25,95.0
+18-21,instagram,Yüksek Kullanıcı (>6s),277,,5.72,19.31,66.95
+18 alti,snapchat,Düşük Kullanıcı (<3s),16,,7.89,9.13,92.06
+18 alti,tiktok,Düşük Kullanıcı (<3s),54,,7.66,6.52,92.93
+22-25,youtube,Düşük Kullanıcı (<3s),11,,7.59,6.36,94.0
+26 ve ustu,youtube,Yüksek Kullanıcı (>6s),2,,5.25,6.5,69.5
+18 alti,reddit,Orta Kullanıcı (3-6s),33,,6.98,12.21,83.91
+22-25,linkedin,Yüksek Kullanıcı (>6s),2,,3.85,24.0,50.5
+22-25,tiktok,Orta Kullanıcı (3-6s),44,,6.85,12.23,84.41
+18 alti,x (twitter),Yüksek Kullanıcı (>6s),13,,6.16,17.85,71.23
+22-25,x (twitter),Düşük Kullanıcı (<3s),5,,7.66,9.4,88.8
+18-21,tiktok,Yüksek Kullanıcı (>6s),237,,5.54,20.03,65.64
+18-21,youtube,Yüksek Kullanıcı (>6s),147,,5.77,20.3,67.25
+22-25,instagram,Orta Kullanıcı (3-6s),59,,6.95,12.24,84.03
+22-25,reddit,Yüksek Kullanıcı (>6s),4,,5.7,15.75,68.5
+22-25,instagram,Düşük Kullanıcı (<3s),22,,7.74,5.77,92.5
+18 alti,youtube,Yüksek Kullanıcı (>6s),71,,5.66,19.52,65.59
+18-21,x (twitter),Yüksek Kullanıcı (>6s),49,,5.75,17.86,66.8
+18-21,linkedin,Orta Kullanıcı (3-6s),34,,7.07,12.94,84.24
+26 ve ustu,instagram,Orta Kullanıcı (3-6s),7,,7.76,9.86,88.43
+22-25,snapchat,Orta Kullanıcı (3-6s),19,,7.02,12.53,83.74
+26 ve ustu,tiktok,Yüksek Kullanıcı (>6s),2,,5.5,16.0,58.0
+26 ve ustu,snapchat,Orta Kullanıcı (3-6s),3,,7.17,13.0,87.67
