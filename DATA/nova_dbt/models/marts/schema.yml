@@ -12,3 +12,20 @@ models:
       - name: total_students
         tests:
           - not_null
+
+version: 2
+
+models:
+  - name: mart_sleep_wellbeing_summary
+    description: "Yaş grubu, platform ve kullanım kategorisine göre uyku, stres ve GPA özeti."
+    columns:
+      - name: total_students
+        tests:
+          - not_null
+      - name: usage_category
+        tests:
+          - accepted_values:
+              values:
+                - "Düşük Kullanıcı (<3s)"
+                - "Orta Kullanıcı (3-6s)"
+                - "Yüksek Kullanıcı (>6s)"
