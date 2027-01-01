@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: mart_model_features
+    description: "Sosyal medya etkisini tahmin eden modelin girdi tablosu."
+    columns:
+      - name: student_id
+        data_tests:
+          - not_null
+          - unique
+      - name: overall_impact
+        data_tests:
+          - not_null
+          - accepted_values:
+              values: ["beneficial", "neutral", "negative"]
