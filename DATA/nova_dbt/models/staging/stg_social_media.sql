@@ -22,10 +22,10 @@ renamed as (
         late_night_usage,
         lower(social_comparison_frequency) as social_comparison_frequency,
         
-        -- Eksik (NULL) verileri güvenli değerlerle doldurma
-        coalesce(perceived_stress_score, 0) as perceived_stress_score,
+        -- Eksik değerler NULL bırakılır, ortalamalara girmez
+        perceived_stress_score,
         mental_health_index,
-        coalesce(academic_performance_gpa, 0.0) as academic_performance_gpa,
+        academic_performance_gpa,
         
         lower(overall_impact) as overall_impact
 
