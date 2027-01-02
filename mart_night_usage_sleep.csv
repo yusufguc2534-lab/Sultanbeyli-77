@@ -1,0 +1,25 @@
+Late_Night_Usage,gender,academic_level,total_students,avg_daily_hours,avg_sleep_hours,avg_sleep_quality
+true,male,high school,406,5.93,6.45,2.25
+false,prefer not to say,high school,11,4.0,6.77,2.64
+false,non-binary,high school,17,4.55,6.89,2.59
+true,non-binary,postgraduate,4,4.63,7.03,3.0
+true,female,postgraduate,67,5.84,6.47,2.3
+true,female,high school,438,6.19,6.41,2.18
+true,prefer not to say,postgraduate,2,3.6,7.55,3.0
+false,male,undergraduate,534,4.28,7.07,2.82
+false,non-binary,postgraduate,5,3.54,7.04,3.0
+true,non-binary,high school,22,6.26,6.29,2.14
+true,female,undergraduate,814,5.98,6.41,2.24
+false,female,high school,293,4.32,7.06,2.79
+true,prefer not to say,undergraduate,45,6.14,6.42,2.09
+false,female,undergraduate,568,4.3,7.11,2.79
+true,prefer not to say,high school,13,5.88,6.21,2.15
+true,male,postgraduate,63,6.42,6.25,2.08
+false,prefer not to say,postgraduate,1,5.7,5.9,3.0
+false,female,postgraduate,54,3.91,7.11,2.81
+false,male,high school,277,4.14,7.08,2.8
+true,non-binary,undergraduate,49,5.99,6.45,2.35
+true,male,undergraduate,721,6.01,6.48,2.27
+false,prefer not to say,undergraduate,21,4.25,7.22,2.76
+false,non-binary,undergraduate,25,4.54,7.12,2.92
+false,male,postgraduate,50,4.16,7.25,3.0

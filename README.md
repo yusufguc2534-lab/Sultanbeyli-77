@@ -29,9 +29,9 @@ Proje, modern **ELT (Extract, Load, Transform)** yaklaşımını benimsemektedir
 
 ###  Kullanılan Teknolojiler
 
-* **Veri Depolama & Sorgulama Motoru:** DuckDB (`dev.duckdb`)
+* **Veri Depolama & Sorgulama Motoru:** DuckDB (`dev.duckdb`, çalıştırınca oluşur)
 
-* **Veri Dönüştürme & Modelleme Katmanı:** dbt Core (v1.12+)
+* **Veri Dönüştürme & Modelleme Katmanı:** dbt Core (v1.10+)
 
 * **Programlama & Otomasyon:** Python 3.x (`duckdb`, `dbt.cli.main`)
 
@@ -47,29 +47,29 @@ Proje dizini aşağıdaki işlevsel modüllerden oluşmaktadır:
 Sultanbeyli-77/
 │
 ├── DATA/
+│   ├── data/                          # Ham veri (Social_media_impact_on_life.csv)
 │   └── nova_dbt/                      # dbt projesinin ana çalışma alanı
-│       ├── analyses/                  # Özel SQL analiz sorguları
-│       ├── macros/                    # dbt SQL makroları ve yardımcı fonksiyonlar
-│       ├── models/                    # SQL Veri Dönüştürme Katmanları
-│       │   ├── staging/               # Ham verilerin veri tiplerinin düzenlendiği katman
-│       │   ├── intermediate/          # Metrik birleştirmeleri ve hesaplama katmanı
-│       │   └── marts/                 # İş birimlerine hazır analitik tablolar
-│       │       ├── mart_demographic_summary.sql  # Demografik ve GPA özet modeli
-│       │       └── mart_platform_impact.sql      # Platform ve psikolojik etki modeli
-│       │
-│       ├── seeds/                     # Sabit veya referans CSV veri kaynakları
-│       ├── snapshots/                 # Zaman içindeki veri değişim takibi (SCD Type 2)
-│       ├── tests/                     # Veri kalitesi, benzersizlik ve null testleri
-│       │
-│       ├── dbt_project.yml            # dbt konfigürasyon ve model kuralları
-│       ├── profiles.yml               # DuckDB veritabanı sürücü bağlantı ayarları
-│       ├── dev.duckdb                 # Derlenmiş DuckDB veritabanı dosyası
-│       ├── mart_demographic_summary.csv # Power BI tüketim verisi (Demografi)
-│       └── mart_platform_impact.csv   # Power BI tüketim verisi (Platform Etkisi)
+│       ├── models/
+│       │   ├── staging/               # Ham verinin okunup düzenlendiği katman
+│       │   ├── indermediate/          # Ara katman: metrik ve sınıflandırmalar
+│       │   └── marts/                 # Analize hazır 6 model ve schema.yml
+│       ├── dbt_project.yml
+│       ├── profiles.yml
+│       └── export_csv.py              # Mart tablolarını CSV olarak dışa aktarır
 │
-├── .gitignore                         # Git takibinden hariç tutulan dosyalar (dev.duckdb vb.)
-└── README.md                          # Detaylı proje dokümantasyonu
+├── mart_*.csv                         # Power BI tüketim verileri
+├── *.pbix                             # Power BI raporları
+├── .gitignore
+└── README.md
+```
 
+## Çalıştırma
+
+```powershell
+cd DATA\nova_dbt
+python -m pip install dbt-duckdb
+python -m dbt.cli.main build --profiles-dir .
+python export_csv.py
 ```
 
 ##  dbt Veri Modelleme Katmanları ve SQL Mantığı
@@ -80,7 +80,7 @@ Projedeki veriler dbt içerisinde 3 ana katmanda işlenmektedir:
 
 * Ham sütun isimleri standart kelimelere dönüştürülür (örn: `snake_case` yapısı).
 
-* Eksik (`NULL`) değerler temizlenir veya varsayılan değerler atanır.
+* Eksik (`NULL`) değerler boş bırakılır; ortalama hesaplarına katılmaz.
 
 * Veri tipleri (`INTEGER`, `FLOAT`, `VARCHAR`) doğrulanır.
 
@@ -94,7 +94,15 @@ Analiz ve Power BI görsellerini besleyen ana iş tabloları şunlardır:
 
 * **`mart_platform_impact`**:
 
-  * **İçerik:** Ana sosyal medya platformları (`primary_platform`) bazında günlük ortalama kullanım süreleri (`avg_daily_hours`), stres skorları (`avg_stress_score`) ve zihinsel sağlık göstergelerini (`avg_mental_health_score`) özetler.
+  * **İçerik:** Ana sosyal medya platformları (`primary_platform`) bazında günlük ortalama kullanım süreleri (`avg_daily_hours`), stres skorları (`avg_stress_score`) ve zihinsel sağlık göstergelerini (`avg_mental_health`) özetler.
+
+* **`mart_sleep_wellbeing_summary`**: Yaş grubu, platform ve kullanım kategorisine göre GPA, uyku, stres ve ruh sağlığı.
+
+* **`mart_night_usage_sleep`**: Gece kullanımı, cinsiyet ve eğitim seviyesine göre kullanım ve uyku.
+
+* **`mart_academic_level_usage`**: Eğitim seviyesi ve cihaza göre kullanım ve ruh sağlığı.
+
+* **`mart_comparison_stress`**: Sosyal karşılaştırma sıklığı, cinsiyet ve eğitim seviyesine göre stres ve ruh sağlığı.
 
 ##  Power BI Dashboard ve Görselleştirme Mimarisi
 
@@ -122,7 +130,7 @@ Power BI üzerinde kurgulanan iş zekası raporu 3 temel bileşenden oluşmaktad
 
    * *X Ekseni:* `primary_platform` (Instagram, TikTok, YouTube vb.)
 
-   * *Y Ekseni:* `avg_stress_score` & `avg_mental_health_score` (Ortalama)
+   * *Y Ekseni:* `avg_stress_score` & `avg_mental_health` (Ortalama)
 
 3. **Yaş Gruplarına Göre Uyku Süreleri (Çizgi Grafik / Line Chart):**
 
@@ -142,9 +150,9 @@ Power BI üzerinde kurgulanan iş zekası raporu 3 temel bileşenden oluşmaktad
 
 Projede veri bütünlüğünü sağlamak için dbt test mekanizmaları kullanılmıştır:
 
-* **`unique` & `not_null` Testleri:** Anahtar sütunların benzersizliği ve boş olmama durumu doğrulanmıştır.
+* **`not_null` Testleri:** Mart modellerindeki temel sütunların boş olmadığı kontrol edilir.
 
-* **Kabul Edilebilir Değer Testleri:** GPA değerlerinin 0.0 - 4.0 aralığında ve günlük saatlerin 0-24 saat arasında olduğu kontrol edilmiştir.
+* **Kabul Edilebilir Değer Testi:** `mart_sleep_wellbeing_summary` içindeki `usage_category` değerleri kontrol edilir.
 
 ##  Ekip Üyeleri ve Katkıda Bulunanlar
 
