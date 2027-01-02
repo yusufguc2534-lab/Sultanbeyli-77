@@ -4,28 +4,44 @@ models:
   - name: mart_demographic_summary
     columns:
       - name: gender
-        tests:
+        data_tests:
           - not_null
 
   - name: mart_platform_impact
     columns:
       - name: total_students
-        tests:
+        data_tests:
           - not_null
 
-version: 2
-
-models:
   - name: mart_sleep_wellbeing_summary
     description: "Yaş grubu, platform ve kullanım kategorisine göre uyku, stres ve GPA özeti."
     columns:
       - name: total_students
-        tests:
+        data_tests:
           - not_null
       - name: usage_category
-        tests:
+        data_tests:
           - accepted_values:
               values:
                 - "Düşük Kullanıcı (<3s)"
                 - "Orta Kullanıcı (3-6s)"
                 - "Yüksek Kullanıcı (>6s)"
+
+  - name: mart_night_usage_sleep
+    columns:
+      - name: late_night_usage
+        data_tests:
+          - not_null
+
+  - name: mart_academic_level_usage
+    columns:
+      - name: academic_level
+        data_tests:
+          - not_null
+
+  - name: mart_comparison_stress
+    columns:
+      - name: social_comparison_frequency
+        data_tests:
+          - not_null
+
