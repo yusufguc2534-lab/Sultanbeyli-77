@@ -5,7 +5,7 @@ import pandas as pd
 import streamlit as st
 from sklearn.base import clone
 
-MODEL_KLASORU = Path(__file__).resolve().parent.parent / "model"
+MODEL_KLASORU = Path(__file__).resolve().parent.parent / "MODEL"
 sys.path.append(str(MODEL_KLASORU))
 from common import HEDEF, KATEGORIK, SAYISAL, MODELLER, pipeline_kur
 
