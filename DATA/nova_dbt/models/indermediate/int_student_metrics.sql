@@ -8,6 +8,7 @@ enriched as (
         age,
         -- Yaş grupları oluşturma (Dashboard'da kırılım yapmak için harika olur)
         case 
+            when age is null then null
             when age < 18 then '18 Yaş Altı'
             when age between 18 and 20 then '18-20 Yaş'
             else '21+ Yaş'
@@ -20,6 +21,7 @@ enriched as (
         
         -- Günlük kullanım yoğunluğu sınıflandırması
         case 
+            when daily_usage_hours is null then null
             when daily_usage_hours > 6 then 'Yüksek Kullanıcı (>6s)'
             when daily_usage_hours between 3 and 6 then 'Orta Kullanıcı (3-6s)'
             else 'Düşük Kullanıcı (<3s)'
