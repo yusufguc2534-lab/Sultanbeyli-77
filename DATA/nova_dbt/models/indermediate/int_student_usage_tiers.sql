@@ -4,6 +4,7 @@ with base as (
 select
     *,
     case
+        when daily_hours is null then null
         when daily_hours < 3 then 'Düşük Kullanıcı (<3s)'
         when daily_hours <= 6 then 'Orta Kullanıcı (3-6s)'
         else 'Yüksek Kullanıcı (>6s)'
